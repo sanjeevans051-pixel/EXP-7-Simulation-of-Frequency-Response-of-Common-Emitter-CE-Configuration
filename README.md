@@ -12,6 +12,8 @@ Procedure
 6.	Click on the Run option → Advanced → select AC Analysis → enter the required amplitude, time delay and step-time values. 
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
 Circuit Diagram
+<img width="1173" height="238" alt="EXP 7 diagram" src="https://github.com/user-attachments/assets/c4846d12-d699-41bc-9dea-42ef821b4717" />
+
 
 
 
@@ -19,6 +21,8 @@ Circuit Diagram
 
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
+<img width="1205" height="240" alt="EXP 7 output" src="https://github.com/user-attachments/assets/ea4c5231-de42-4e8b-bd98-855e8483e36d" />
+
 
 
 
